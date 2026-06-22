@@ -26,6 +26,7 @@ const PLATFORMS: &[(&str, &str, &str, &str, &str)] = &[
     ("stm32f412gdiscovery", "0x08030000", "256K"     , "0x20004000", "112K"   ),
     ("nano33ble"          , "0x00050000", "704K"     , "0x20005000", "240K"   ),
     ("psc3m5_evk"         , "0x32020000", "0x20000"  , "0x34006000", "0x5800" ),
+    ("musca_b1"           , "0x10100000", "0x100000" , "0x30005000", "0x2C000"   ),
 ];
 
 /// Helper function to configure cargo to use suitable linker scripts for

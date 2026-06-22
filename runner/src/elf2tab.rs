@@ -24,6 +24,7 @@ fn get_platform_architecture(platform: &str) -> Option<&'static str> {
         "opentitan" | "esp32_c3_devkitm_1" => Some("riscv32imc"),
         "hifive1" | "qemu_rv32_virt" => Some("riscv32imac"),
         "psc3m5_evk" => Some("cortex-m33"),
+        "musca_b1" => Some("cortex-m33"),
         _ => None,
     }
 }
